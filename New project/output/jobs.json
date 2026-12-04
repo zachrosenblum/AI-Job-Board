@@ -432,6 +432,18 @@
     "match_reason": "entry_title"
   },
   {
+    "company": "OpenAI",
+    "title": "Executive Recruiting Coordinator",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72",
+    "posted_at": "2026-12-03T18:03:14.008+00:00",
+    "source": "ashby",
+    "careers_url": "https://openai.com/careers/search",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
     "company": "Anthropic",
     "title": "Applied AI Architect, International Policy",
     "location": "San Francisco, CA | New York City, NY",
@@ -517,18 +529,6 @@
   },
   {
     "company": "Anthropic",
-    "title": "Google Cloud GTM Partnerships Lead",
-    "location": "Paris, France",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496887008",
-    "posted_at": "2026-12-01T13:29:50-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
     "title": "Head of Regulated Industries, Customer Success",
     "location": "San Francisco, CA | New York City, NY",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5416020008",
@@ -560,6 +560,18 @@
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
     "min_years": 8,
+    "entry_level": true,
+    "match_reason": "entry_title"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Internal Mobility Partner",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
+    "posted_at": "2026-12-03T13:33:36-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 4,
     "entry_level": true,
     "match_reason": "entry_title"
   },
@@ -614,9 +626,9 @@
   {
     "company": "Anthropic",
     "title": "Manager, Customer Success",
-    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "location": "Austin, TX; Boston, MA; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
-    "posted_at": "2026-12-02T12:50:00-05:00",
+    "posted_at": "2026-12-04T13:20:40-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
     "min_years": 2,
@@ -650,8 +662,8 @@
   {
     "company": "Anthropic",
     "title": "Manager, Forward Deployed Engineering",
-    "location": "Munich, Germany",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
+    "location": "Paris, France",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
     "posted_at": "2026-12-01T13:29:50-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
@@ -674,8 +686,8 @@
   {
     "company": "Anthropic",
     "title": "Manager, Forward Deployed Engineering",
-    "location": "Paris, France",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+    "location": "Munich, Germany",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
     "posted_at": "2026-12-01T13:29:50-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
@@ -1297,18 +1309,6 @@
   },
   {
     "company": "Retell AI",
-    "title": "Applied AI Engineer (Customer Facing), Spanish speaking",
-    "location": "San Francisco Bay Area",
-    "url": "https://jobs.ashbyhq.com/retell-ai/1b10f02d-d474-4a67-85f4-8697a39a4e38",
-    "posted_at": "2026-11-17T20:37:05.142+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.retellai.com/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Retell AI",
     "title": "Senior React Engineer",
     "location": "San Francisco Bay Area",
     "url": "https://jobs.ashbyhq.com/retell-ai/32317703-0e9f-498d-9849-777134764c90",
@@ -1457,6 +1457,18 @@
     "location": "Paris",
     "url": "https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59",
     "posted_at": "2026-11-15T16:28:48.608+00:00",
+    "source": "ashby",
+    "careers_url": "https://www.photoroom.com/careers",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Photoroom",
+    "title": "Open Application",
+    "location": "Paris",
+    "url": "https://jobs.ashbyhq.com/photoroom/7bd6681c-d26a-4f8d-837c-2b3d66b04333",
+    "posted_at": "2026-12-03T16:53:16.997+00:00",
     "source": "ashby",
     "careers_url": "https://www.photoroom.com/careers",
     "min_years": 2,
@@ -1621,7 +1633,7 @@
   },
   {
     "company": "Cognition",
-    "title": "Founding Recruiting Operations Coordinator - APJ",
+    "title": "Talent Operations Coordinator - APJ",
     "location": "Singapore",
     "url": "https://jobs.ashbyhq.com/cognition/02a11025-60b3-4c06-8bb5-c6c34ddaa878",
     "posted_at": "2026-08-24T14:40:41.799+00:00",
@@ -1717,7 +1729,7 @@
   },
   {
     "company": "Cognition",
-    "title": "Recruiting Coordinator - UK",
+    "title": "Talent Operations Coordinator - UK",
     "location": "London",
     "url": "https://jobs.ashbyhq.com/cognition/978ed15a-d202-4ffa-ab2d-be345cc9ff06",
     "posted_at": "2026-11-02T11:27:01.584+00:00",
