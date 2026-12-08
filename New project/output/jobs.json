@@ -289,18 +289,6 @@
   },
   {
     "company": "OpenAI",
-    "title": "Account Director, Federal Partnerships (Defense)",
-    "location": "Washington, DC",
-    "url": "https://jobs.ashbyhq.com/openai/88d4dce1-a3ef-495f-b711-54988812336b",
-    "posted_at": "2026-10-29T17:52:30.432+00:00",
-    "source": "ashby",
-    "careers_url": "https://openai.com/careers/search",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "OpenAI",
     "title": "Forward Deployed Engineering Manager, Financial Services",
     "location": "New York City",
     "url": "https://jobs.ashbyhq.com/openai/8e7ba2dd-d632-4a8b-b95b-e2592f77a679",
@@ -310,18 +298,6 @@
     "min_years": 2,
     "entry_level": false,
     "match_reason": "min_years_2"
-  },
-  {
-    "company": "OpenAI",
-    "title": "Associate General Counsel, Security & National Security",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818",
-    "posted_at": "2026-11-24T20:36:52.275+00:00",
-    "source": "ashby",
-    "careers_url": "https://openai.com/careers/search",
-    "min_years": 15,
-    "entry_level": true,
-    "match_reason": "entry_title"
   },
   {
     "company": "OpenAI",
@@ -529,6 +505,18 @@
   },
   {
     "company": "Anthropic",
+    "title": "Head of Deal Desk - International",
+    "location": "Dublin, IE",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358100008",
+    "posted_at": "2026-12-07T10:03:54-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": null,
+    "entry_level": true,
+    "match_reason": "entry_title"
+  },
+  {
+    "company": "Anthropic",
     "title": "Head of Regulated Industries, Customer Success",
     "location": "San Francisco, CA | New York City, NY",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5416020008",
@@ -613,18 +601,6 @@
   },
   {
     "company": "Anthropic",
-    "title": "Legal Specialist, Law Enforcement",
-    "location": "San Francisco, CA | New York City, NY",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474559008",
-    "posted_at": "2026-12-01T13:29:50-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
     "title": "Manager, Customer Success",
     "location": "Austin, TX; Boston, MA; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
@@ -662,18 +638,6 @@
   {
     "company": "Anthropic",
     "title": "Manager, Forward Deployed Engineering",
-    "location": "Paris, France",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
-    "posted_at": "2026-12-01T13:29:50-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
-    "title": "Manager, Forward Deployed Engineering",
     "location": "London, UK",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
     "posted_at": "2026-12-01T13:29:50-05:00",
@@ -689,6 +653,30 @@
     "location": "Munich, Germany",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
     "posted_at": "2026-12-01T13:29:50-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Manager, Forward Deployed Engineering",
+    "location": "Paris, France",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+    "posted_at": "2026-12-01T13:29:50-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Recruiting Coordinator [contract]",
+    "location": "Remote-Friendly, United States",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5041174008",
+    "posted_at": "2026-12-07T15:45:57-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
     "min_years": 2,
@@ -913,18 +901,6 @@
   },
   {
     "company": "Lorikeet",
-    "title": "Forward Deployed Product Manager",
-    "location": "US - Remote",
-    "url": "https://jobs.ashbyhq.com/Lorikeet/078c3133-7512-4f62-9b34-fda0434a09e1",
-    "posted_at": "2026-10-25T20:06:35.140+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.lorikeetcx.ai/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Lorikeet",
     "title": "Partnerships Lead",
     "location": "US - Remote",
     "url": "https://jobs.ashbyhq.com/Lorikeet/197c897d-396a-46e3-b430-80ea482def71",
@@ -958,18 +934,6 @@
     "min_years": 1,
     "entry_level": false,
     "match_reason": "min_years_1"
-  },
-  {
-    "company": "Notion",
-    "title": "Engineering Manager, Mobile AI",
-    "location": "New York, New York",
-    "url": "https://jobs.ashbyhq.com/notion/3979a6f5-2abb-447b-bd3a-0565b06bae24",
-    "posted_at": "2026-05-21T16:12:14.026+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.notion.so/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
   },
   {
     "company": "Notion",
@@ -1885,18 +1849,6 @@
   },
   {
     "company": "Serval",
-    "title": "Field Marketing Manager",
-    "location": "New York",
-    "url": "https://jobs.ashbyhq.com/Serval/ed611c6d-8cfa-40de-b195-fa2faeaace02",
-    "posted_at": "2026-09-29T17:16:09.590+00:00",
-    "source": "ashby",
-    "careers_url": "https://serval.com/careers",
-    "min_years": 1,
-    "entry_level": false,
-    "match_reason": "min_years_1"
-  },
-  {
-    "company": "Serval",
     "title": "Sales Manager, Majors - East",
     "location": "New York",
     "url": "https://jobs.ashbyhq.com/Serval/974fee4c-14e3-4e54-8cf1-933fe6730202",
@@ -1963,30 +1915,6 @@
     "posted_at": "2026-11-10T22:39:28.583+00:00",
     "source": "ashby",
     "careers_url": "https://serval.com/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Serval",
-    "title": "Head of Associate AE",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/Serval/4b02e4b1-8d45-4c14-84b9-960f015ad26b",
-    "posted_at": "2026-09-25T13:02:59.099+00:00",
-    "source": "ashby",
-    "careers_url": "https://serval.com/careers",
-    "min_years": 2,
-    "entry_level": true,
-    "match_reason": "entry_title"
-  },
-  {
-    "company": "Read AI",
-    "title": "Product Designer - Growth",
-    "location": "Read AI - Seattle HQ",
-    "url": "https://jobs.ashbyhq.com/read-ai/28f8d16a-949b-4523-b8e3-3ef57386ef2b",
-    "posted_at": "2026-10-08T17:32:16.179+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.read.ai/careers",
     "min_years": 2,
     "entry_level": false,
     "match_reason": "min_years_2"
