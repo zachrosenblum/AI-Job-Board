@@ -85,18 +85,6 @@
   },
   {
     "company": "OpenAI",
-    "title": "Physical Design Engineer",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/openai/5a265d2b-683f-4cea-9b69-8e137e704ab3",
-    "posted_at": "2026-09-15T17:43:37.110+00:00",
-    "source": "ashby",
-    "careers_url": "https://openai.com/careers/search",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "OpenAI",
     "title": "Account Associate - Singapore",
     "location": "Singapore",
     "url": "https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c",
@@ -397,18 +385,6 @@
   },
   {
     "company": "Anthropic",
-    "title": "Applied AI Architect, International Policy",
-    "location": "San Francisco, CA | New York City, NY",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473195008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 4,
-    "entry_level": true,
-    "match_reason": "entry_title"
-  },
-  {
-    "company": "Anthropic",
     "title": "Data Center Asset Management, Commercial Associate",
     "location": "San Francisco, CA | New York City, NY",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468352008",
@@ -418,6 +394,18 @@
     "min_years": null,
     "entry_level": true,
     "match_reason": "entry_title"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Discovery Operations Analyst",
+    "location": "New York City, NY; San Francisco, CA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
+    "posted_at": "2026-12-11T23:30:00-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
   },
   {
     "company": "Anthropic",
@@ -601,6 +589,18 @@
   },
   {
     "company": "Anthropic",
+    "title": "International Policy Lead, Technical Government Partnerships",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507996008",
+    "posted_at": "2026-12-11T16:41:13-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": null,
+    "entry_level": true,
+    "match_reason": "entry_title"
+  },
+  {
+    "company": "Anthropic",
     "title": "Manager, Customer Success",
     "location": "Austin, TX; Boston, MA; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
@@ -626,8 +626,32 @@
   {
     "company": "Anthropic",
     "title": "Manager, Forward Deployed Engineering",
+    "location": "New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+    "posted_at": "2026-12-10T15:06:58-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Manager, Forward Deployed Engineering",
     "location": "Paris, France",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+    "posted_at": "2026-12-10T15:06:58-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Manager, Forward Deployed Engineering",
+    "location": "Munich, Germany",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
     "posted_at": "2026-12-10T15:06:58-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
@@ -649,22 +673,10 @@
   },
   {
     "company": "Anthropic",
-    "title": "Manager, Forward Deployed Engineering",
-    "location": "New York City, NY",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
-    "title": "Manager, Forward Deployed Engineering",
-    "location": "Munich, Germany",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
+    "title": "Recruiting Coordinator [contract]",
+    "location": "London, UK",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486491008",
+    "posted_at": "2026-12-11T18:40:41-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
     "min_years": 2,
@@ -1714,6 +1726,42 @@
     "min_years": 1,
     "entry_level": false,
     "match_reason": "min_years_1"
+  },
+  {
+    "company": "Cognition",
+    "title": "Regional Sales Director - Industrial (Japan)",
+    "location": "Tokyo",
+    "url": "https://jobs.ashbyhq.com/cognition/6339656a-b1bc-4b91-b1ab-cf4f75ee61fc",
+    "posted_at": "2026-12-11T22:54:57.572+00:00",
+    "source": "ashby",
+    "careers_url": "https://cognition.ai/careers",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Cognition",
+    "title": "Regional Sales Director - Tech & Commercial (Japan)",
+    "location": "Tokyo",
+    "url": "https://jobs.ashbyhq.com/cognition/34fe4d2d-179d-4b89-8ebe-dd8e685b9e67",
+    "posted_at": "2026-12-11T22:59:22.599+00:00",
+    "source": "ashby",
+    "careers_url": "https://cognition.ai/careers",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Cognition",
+    "title": "Regional Sales Director - Telecom, Internet, & Media (Japan)",
+    "location": "Tokyo",
+    "url": "https://jobs.ashbyhq.com/cognition/3e5eec74-d8ac-4425-8046-1cffdcaa6853",
+    "posted_at": "2026-12-11T22:35:21.742+00:00",
+    "source": "ashby",
+    "careers_url": "https://cognition.ai/careers",
+    "min_years": 3,
+    "entry_level": true,
+    "match_reason": "entry_title"
   },
   {
     "company": "OpusClip",
