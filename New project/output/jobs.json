@@ -566,6 +566,18 @@
   {
     "company": "Anthropic",
     "title": "International Infrastructure Accounting",
+    "location": "Sydney, Australia",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508534008",
+    "posted_at": "2026-12-13T21:53:05-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 10,
+    "entry_level": true,
+    "match_reason": "entry_title"
+  },
+  {
+    "company": "Anthropic",
+    "title": "International Infrastructure Accounting",
     "location": "Dublin, IE",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475136008",
     "posted_at": "2026-12-10T15:06:58-05:00",
@@ -638,18 +650,6 @@
   {
     "company": "Anthropic",
     "title": "Manager, Forward Deployed Engineering",
-    "location": "Paris, France",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
-    "title": "Manager, Forward Deployed Engineering",
     "location": "Munich, Germany",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
     "posted_at": "2026-12-10T15:06:58-05:00",
@@ -664,6 +664,18 @@
     "title": "Manager, Forward Deployed Engineering",
     "location": "London, UK",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
+    "posted_at": "2026-12-10T15:06:58-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Manager, Forward Deployed Engineering",
+    "location": "Paris, France",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
     "posted_at": "2026-12-10T15:06:58-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
