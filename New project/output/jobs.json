@@ -265,6 +265,18 @@
   },
   {
     "company": "OpenAI",
+    "title": "Software Engineer, Distributed Systems Reliability",
+    "location": "Seattle",
+    "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
+    "posted_at": "2026-12-17T19:19:29.060+00:00",
+    "source": "ashby",
+    "careers_url": "https://openai.com/careers/search",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "OpenAI",
     "title": "Growth Client Partner, Scaled Ads (MM - French Market)",
     "location": "Dublin, Ireland",
     "url": "https://jobs.ashbyhq.com/openai/ecb9e67e-8842-472b-a928-0291304ea7e5",
@@ -392,6 +404,30 @@
     "source": "ashby",
     "careers_url": "https://openai.com/careers/search",
     "min_years": 1,
+    "entry_level": true,
+    "match_reason": "entry_title"
+  },
+  {
+    "company": "OpenAI",
+    "title": "Account Director, Partnerships - International Public Sector",
+    "location": "London, UK",
+    "url": "https://jobs.ashbyhq.com/openai/cfcc95dd-5d4b-4564-999f-5e51e09a24ff",
+    "posted_at": "2026-12-18T17:21:00.577+00:00",
+    "source": "ashby",
+    "careers_url": "https://openai.com/careers/search",
+    "min_years": 12,
+    "entry_level": true,
+    "match_reason": "entry_title"
+  },
+  {
+    "company": "Anthropic",
+    "title": "Associate Applied AI, Rotational Program",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+    "posted_at": "2026-12-18T12:47:41-05:00",
+    "source": "greenhouse",
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "min_years": 0,
     "entry_level": true,
     "match_reason": "entry_title"
   },
@@ -589,18 +625,6 @@
   },
   {
     "company": "Anthropic",
-    "title": "International Infrastructure Accounting",
-    "location": "Dublin, IE",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475136008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 10,
-    "entry_level": true,
-    "match_reason": "entry_title"
-  },
-  {
-    "company": "Anthropic",
     "title": "International Policy Lead, Technical Government Partnerships",
     "location": "London, UK",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008",
@@ -650,32 +674,8 @@
   {
     "company": "Anthropic",
     "title": "Manager, Forward Deployed Engineering",
-    "location": "London, UK",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
-    "title": "Manager, Forward Deployed Engineering",
     "location": "Paris, France",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Anthropic",
-    "title": "Manager, Forward Deployed Engineering",
-    "location": "Munich, Germany",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
     "posted_at": "2026-12-10T15:06:58-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
@@ -697,10 +697,10 @@
   },
   {
     "company": "Anthropic",
-    "title": "Recruiting Coordinator [contract]",
-    "location": "London, UK",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486491008",
-    "posted_at": "2026-12-11T18:40:41-05:00",
+    "title": "Manager, Forward Deployed Engineering",
+    "location": "Munich, Germany",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
+    "posted_at": "2026-12-10T15:06:58-05:00",
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
     "min_years": 2,
@@ -740,18 +740,6 @@
     "source": "greenhouse",
     "careers_url": "https://www.anthropic.com/careers/jobs",
     "min_years": 12,
-    "entry_level": true,
-    "match_reason": "entry_title"
-  },
-  {
-    "company": "Anthropic",
-    "title": "SOX and Internal Audit, Order-to-Cash",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
-    "posted_at": "2026-12-16T19:18:26-05:00",
-    "source": "greenhouse",
-    "careers_url": "https://www.anthropic.com/careers/jobs",
-    "min_years": 8,
     "entry_level": true,
     "match_reason": "entry_title"
   },
@@ -910,18 +898,6 @@
     "min_years": 2,
     "entry_level": false,
     "match_reason": "min_years_2"
-  },
-  {
-    "company": "Lorikeet",
-    "title": "Business Development Representative",
-    "location": "US - Remote",
-    "url": "https://jobs.ashbyhq.com/Lorikeet/b4129964-6d87-416f-82ce-dddd00d4a1b6",
-    "posted_at": "2026-10-29T18:03:31.531+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.lorikeetcx.ai/careers",
-    "min_years": 1,
-    "entry_level": false,
-    "match_reason": "min_years_1"
   },
   {
     "company": "Lorikeet",
@@ -1165,6 +1141,18 @@
   },
   {
     "company": "Notion",
+    "title": "Customer Security Assurance Analyst",
+    "location": "Seoul, South Korea",
+    "url": "https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823",
+    "posted_at": "2026-12-18T00:27:43.050+00:00",
+    "source": "ashby",
+    "careers_url": "https://www.notion.so/careers",
+    "min_years": 2,
+    "entry_level": false,
+    "match_reason": "min_years_2"
+  },
+  {
+    "company": "Notion",
     "title": "Software Engineer, Developer Platform",
     "location": "San Francisco, California",
     "url": "https://jobs.ashbyhq.com/notion/8c0bf773-e536-45c9-9a6c-8ee478148cc8",
@@ -1201,8 +1189,8 @@
   },
   {
     "company": "Notion",
-    "title": "Software Engineering Intern, Frontend (Summer 2027)",
-    "location": "New York, New York",
+    "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+    "location": "San Francisco, California",
     "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
     "posted_at": "2026-11-06T18:42:11.019+00:00",
     "source": "ashby",
@@ -1465,18 +1453,6 @@
   },
   {
     "company": "Photoroom",
-    "title": "Senior People Ops Manager (International)",
-    "location": "Paris",
-    "url": "https://jobs.ashbyhq.com/photoroom/12001ea8-3725-4ac7-a5dc-cb2165678223",
-    "posted_at": "2026-10-07T17:08:54.377+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.photoroom.com/careers",
-    "min_years": null,
-    "entry_level": true,
-    "match_reason": "entry_title"
-  },
-  {
-    "company": "Photoroom",
     "title": "Product ML Engineer",
     "location": "Paris",
     "url": "https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59",
@@ -1730,7 +1706,7 @@
   {
     "company": "Cognition",
     "title": "Regional Sales Director",
-    "location": "San Francisco, Austin, New York City",
+    "location": "San Francisco",
     "url": "https://jobs.ashbyhq.com/cognition/5be1f6c8-a40e-4eb0-9fa5-9001cd32ebf6",
     "posted_at": "2026-07-08T15:50:34.570+00:00",
     "source": "ashby",
@@ -1766,7 +1742,7 @@
   {
     "company": "Cognition",
     "title": "Sales Development Manager",
-    "location": "San Francisco, Austin, New York City",
+    "location": "San Francisco",
     "url": "https://jobs.ashbyhq.com/cognition/55924ca2-ad7e-4f31-a634-8166aee3dfed",
     "posted_at": "2026-10-16T19:38:08.821+00:00",
     "source": "ashby",
