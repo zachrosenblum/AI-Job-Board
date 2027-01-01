@@ -792,54 +792,6 @@
     "match_reason": "min_years_1"
   },
   {
-    "company": "Lorikeet",
-    "title": "Account Executive",
-    "location": "US - Remote",
-    "url": "https://jobs.ashbyhq.com/Lorikeet/c7ba6b9e-7b65-4d7b-9f62-0c2f5ec344e3",
-    "posted_at": "2026-09-17T23:39:05.197+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.lorikeetcx.ai/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Lorikeet",
-    "title": "Software Engineer",
-    "location": "Sydney, Australia HQ",
-    "url": "https://jobs.ashbyhq.com/Lorikeet/4c8048f2-49a7-43b9-b950-2f70c6d3e371",
-    "posted_at": "2026-11-13T10:54:16.652+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.lorikeetcx.ai/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Lorikeet",
-    "title": "Mid-Market Account Executive",
-    "location": "US - Remote",
-    "url": "https://jobs.ashbyhq.com/Lorikeet/d61db179-9d0e-417b-b0c9-f739814a86e1",
-    "posted_at": "2026-10-25T22:31:10.826+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.lorikeetcx.ai/careers",
-    "min_years": 2,
-    "entry_level": false,
-    "match_reason": "min_years_2"
-  },
-  {
-    "company": "Lorikeet",
-    "title": "Junior Account Executive (EMEA)",
-    "location": "London, UK",
-    "url": "https://jobs.ashbyhq.com/Lorikeet/d5284f89-20f1-4f61-b3fd-2ec77900a8f0",
-    "posted_at": "2026-11-23T22:37:52.109+00:00",
-    "source": "ashby",
-    "careers_url": "https://www.lorikeetcx.ai/careers",
-    "min_years": 3,
-    "entry_level": true,
-    "match_reason": "entry_title"
-  },
-  {
     "company": "Notion",
     "title": "Manager, Sales Development",
     "location": "New York, New York",
